@@ -1,0 +1,35 @@
+{
+  "shape_after_sampling": [
+    283078,
+    82
+  ],
+  "n_numeric_features": 77,
+  "NaN_total": 129,
+  "+Inf_total": 447,
+  "-Inf_total": 0,
+  "NaN_columns": {
+    "Flow Bytes/s": 129
+  },
+  "Inf_columns": {
+    "Flow Bytes/s": 159,
+    "Flow Packets/s": 288
+  },
+  "constant_columns": [
+    "Bwd PSH Flags",
+    "Bwd URG Flags",
+    "Fwd Avg Bytes/Bulk",
+    "Fwd Avg Packets/Bulk",
+    "Fwd Avg Bulk Rate",
+    "Bwd Avg Bytes/Bulk",
+    "Bwd Avg Packets/Bulk",
+    "Bwd Avg Bulk Rate"
+  ],
+  "near_constant_columns(>99.9% one value)": [
+    "Fwd URG Flags",
+    "RST Flag Count",
+    "CWE Flag Count",
+    "ECE Flag Count"
+  ],
+  "duplicate_rows(features+label)": 41057,
+  "conflicting_duplicates(same features, different label)": 53
+}

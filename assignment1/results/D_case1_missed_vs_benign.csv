@@ -1,0 +1,9 @@
+,missed Bot (median),benign train (median)
+Flow Duration,1.009492e+06,61289.5
+Total Fwd Packets,3.0,2.0
+Total Backward Packets,3.0,2.0
+Flow Bytes/s,17.830751,3368.6978
+Flow Packets/s,5.9435835,64.25723
+Packet Length Mean,2.5714285,67.2
+Fwd Packet Length Max,0.0,46.0
+Init_Win_bytes_forward,8192.0,237.0

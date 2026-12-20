@@ -1,0 +1,14 @@
+Label,n,MLP right,HGB right
+BENIGN,490,237,253
+DDoS,1,0,1
+DoS Hulk,274,0,274
+DoS Slowhttptest,3,3,0
+DoS slowloris,9,0,9
+FTP-Patator,2,0,2
+Heartbleed,1,0,1
+Infiltration,2,0,2
+PortScan,9,0,9
+SSH-Patator,1,0,1
+Web Attack - Brute Force,2,0,2
+Web Attack - Sql Injection,1,1,0
+Web Attack - XSS,1,1,0

@@ -1,0 +1,9 @@
+,FP benign (median),all benign train (median)
+Flow Duration,99.0,61289.5
+Total Fwd Packets,2.0,2.0
+Total Backward Packets,1.0,2.0
+Flow Bytes/s,0.0,3368.6978
+Flow Packets/s,20202.02,64.25723
+Packet Length Mean,0.0,67.2
+Fwd Packet Length Max,0.0,46.0
+Init_Win_bytes_forward,242.0,237.0

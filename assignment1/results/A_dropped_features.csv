@@ -1,0 +1,15 @@
+feature,reason
+Destination Port,identifier / session leakage
+Bwd PSH Flags,constant
+Bwd URG Flags,constant
+Fwd Avg Bytes/Bulk,constant
+Fwd Avg Packets/Bulk,constant
+Fwd Avg Bulk Rate,constant
+Bwd Avg Bytes/Bulk,constant
+Bwd Avg Packets/Bulk,constant
+Bwd Avg Bulk Rate,constant
+Fwd URG Flags,near-constant (>99.9% one value)
+RST Flag Count,near-constant (>99.9% one value)
+CWE Flag Count,near-constant (>99.9% one value)
+ECE Flag Count,near-constant (>99.9% one value)
+Fwd Header Length.1,duplicate column of 'Fwd Header Length'
