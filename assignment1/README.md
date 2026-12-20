@@ -18,4 +18,4 @@ Test set, mean ± std over seeds 42 / 1024 / 2026:
 | MLP | 0.9716 ± 0.0034 | 0.9314 | 0.0107 | 0.8939 |
 
 Dataset: CIC-IDS2017, Canadian Institute for Cybersecurity (UNB). Not included in the repo.
-AI use: Claude (Anthropic) helped write the notebook code.
+AI use: Claude (Anthropic) helped correct the notebook code.
